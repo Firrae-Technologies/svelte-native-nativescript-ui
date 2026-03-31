@@ -43,7 +43,7 @@
     "rollup-plugin-commonjs": "^10.1.0",
     "rollup-plugin-node-resolve": "^5.2.0",
     "rollup-plugin-typescript2": "^0.27.2",
-    "svelte": "^3.24.1",
+    "svelte": "^5.53.5",
     "svelte-native": "file:../svelte-native/dist",
     "@nativescript/core": "~7.0.0",
     "@nativescript/types": "~7.0.1",
