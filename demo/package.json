@@ -20,7 +20,7 @@
     "nativescript-ui-autocomplete": "~7.0.2",
     "svelte-native-nativescript-ui": "file:../dist",
     "@nativescript/core": "7.0.0",
-    "@nativescript/webpack": "3.0.0"
+    "@nativescript/webpack": "5.0.35"
   },
   "devDependencies": {
     "@nativescript/android": "7.0.0",
